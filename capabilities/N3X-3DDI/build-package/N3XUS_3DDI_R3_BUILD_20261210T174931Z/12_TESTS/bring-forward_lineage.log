@@ -1,0 +1,19 @@
+============================================================
+BRING-FORWARD LINEAGE
+============================================================
+  [OK ] 20D tensor fabric        2a5f32b5cca6
+  [OK ] 3DG3 sovereign engine    9d0fc1ccc7a0
+  [OK ] QM fabric                48d51f5f5bb5
+  [OK ] Continuum                d38a73464a31
+  [OK ] Brand module             311e9b10f8de
+  [OK ] Brand kernel             70c93f537e57
+  [OK ] 3VO front door           5edde606723d
+  [OK ] QHPC runner              73d4f39558ba
+  [OK ] Talos hypervisor         98c5376629d0
+  [OK ] Sovereign edge seal      58e9cf38ae4f
+  [OK ] 30-day report            bad060ad6f91
+  [OK ] Engine fabric            c9d60c7db0f4
+
+  12/12 recovered surfaces present
+
+LINEAGE RESULT: PASS

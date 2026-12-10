@@ -1,0 +1,6 @@
+Validating with the REAL QHPC-Ecosystem CLI:
+  capability (20D)    : exit=0 :: Contract valid: capability (/workspace/project/n3x_3ddi/framework/n3x-3ddi-capability.yaml)
+  artifact-type       : exit=0 :: Contract valid: artifact-type (/workspace/project/n3x_3ddi/framework/n3x-spatial-frame-artifact-type.yaml)
+  capability (brand)  : exit=0 :: Contract valid: capability (/workspace/project/n3x_3ddi/framework/n3x-brand-capability.yaml)
+
+FRAMEWORK EXECUTION: PASS

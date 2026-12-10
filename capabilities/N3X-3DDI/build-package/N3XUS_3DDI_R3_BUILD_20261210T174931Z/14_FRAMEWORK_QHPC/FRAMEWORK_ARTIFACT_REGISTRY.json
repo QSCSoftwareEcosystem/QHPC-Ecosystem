@@ -1,0 +1,17 @@
+{
+  "artifact_validate": {
+    "exit": 0,
+    "output": "Contract valid: artifact (/workspace/project/n3x_3ddi/framework/artifacts/spatial-frame-artifact.yaml)"
+  },
+  "passed": true,
+  "payload_matches_type": true,
+  "payload_sha256": "67baf4e2576d92bd154d46db6fcb1fdc6d0f5129c2d25803f9b48a58f3aa9b24",
+  "registry_build": {
+    "exit": 0,
+    "output": "Registry built: /workspace/project/n3x_3ddi/framework/registry.json (2 capabilities, sha256:16ad33196bcaab7956b24dead3f1b06a90a8ed8937a314f2e07e5b42f9dcd0df)"
+  },
+  "registry_validate": {
+    "exit": 0,
+    "output": "Registry valid: /workspace/project/n3x_3ddi/framework/registry.json (2 capabilities)"
+  }
+}

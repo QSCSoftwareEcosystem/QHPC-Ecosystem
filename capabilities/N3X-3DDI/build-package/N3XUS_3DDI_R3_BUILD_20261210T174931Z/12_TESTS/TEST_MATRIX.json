@@ -1,0 +1,82 @@
+[
+  {
+    "captured_utc": "2026-12-10T17:55:24.149381+00:00",
+    "command": "/usr/local/bin/python3 r3_bind_20d.py",
+    "exit_code": 0,
+    "output_sha256": "0b552f64bad3eb8a49542e097a5d0ff8ac04fa3653f75184d2b7dd6011fdfa3f",
+    "passed": true,
+    "suite": "20D contract binding"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:24.249619+00:00",
+    "command": "/usr/local/bin/python3 tests/test_domain.py",
+    "exit_code": 0,
+    "output_sha256": "0a8a9d2001b5f449cd7065ad86c7e175af575112d2ce37ab82c5e9d7d760865e",
+    "passed": true,
+    "suite": "domain schema"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:24.280888+00:00",
+    "command": "/usr/local/bin/python3 tests/test_brand.py",
+    "exit_code": 0,
+    "output_sha256": "2a533843a6fbc022f0d805ae502df552ed7bb486b1376ed183665861e168c96d",
+    "passed": true,
+    "suite": "brand engine"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:25.296818+00:00",
+    "command": "/usr/local/bin/python3 r3e_vertical_slice.py",
+    "exit_code": 0,
+    "output_sha256": "dd71fe7d879a84e79350cfc45acc1c0c4ddc02df775bdff3726d54abca4adf7a",
+    "passed": true,
+    "suite": "vertical slice"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:25.343902+00:00",
+    "command": "/usr/local/bin/python3 r3f_master_registry.py",
+    "exit_code": 0,
+    "output_sha256": "0e0102980e9c55b1f3a53fe2ea3e7dd8fdacfa5b8f1a3fd35b7012d4f41643f5",
+    "passed": true,
+    "suite": "master registry"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:25.394682+00:00",
+    "command": "/usr/local/bin/python3 r3g_microbuilds.py",
+    "exit_code": 0,
+    "output_sha256": "a27442907957b100f752b79d2089b2985a8ea7b1ca018a552b43a14db78299a2",
+    "passed": true,
+    "suite": "micro builds"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:25.441529+00:00",
+    "command": "/usr/local/bin/python3 r3h_economics.py",
+    "exit_code": 0,
+    "output_sha256": "d034923b0aa806cebca07645f09238d9e6a0f175cac3b19da55cf54eccbb58d1",
+    "passed": true,
+    "suite": "economics"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:26.084905+00:00",
+    "command": "/usr/local/bin/python3 framework_conform.py",
+    "exit_code": 0,
+    "output_sha256": "2dc163ca47f5e9abbb1b00486f28a24e39eedad92c6beaea5e7206446df8e72e",
+    "passed": true,
+    "suite": "framework conformance"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:26.981040+00:00",
+    "command": "/usr/local/bin/python3 framework_artifact.py",
+    "exit_code": 0,
+    "output_sha256": "200a095effdfaa34dc9b2f7b27ef0e520eee13a36d2ac259e50c083647a8b106",
+    "passed": true,
+    "suite": "framework artifact+registry"
+  },
+  {
+    "captured_utc": "2026-12-10T17:55:27.007250+00:00",
+    "command": "/usr/local/bin/python3 bring_forward.py",
+    "exit_code": 0,
+    "output_sha256": "4bdf21769c329e1c93d3e4ee1120d2baec80c233cf2821a5a00e7d4187bb555b",
+    "passed": true,
+    "suite": "bring-forward lineage"
+  }
+]

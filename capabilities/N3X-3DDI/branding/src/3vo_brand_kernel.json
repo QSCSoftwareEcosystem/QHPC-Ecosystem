@@ -1,0 +1,74 @@
+{
+  "$schema": "puabo-trio-3vo/brand-kernel/v1",
+  "name": "PUABO:TRIO:3VO",
+  "slogan": "THREE. VISION. ONE ECOSYSTEM.",
+  "slogan_parts": ["THREE", "VISION", "ONE"],
+  "slogan_tail": "ECOSYSTEM",
+  "expansion": "Three Vision One",
+  "subsystem": "20D TECHNOLOGY",
+  "philosophy": "Ancient Wisdom | Sovereign Technology | Infinite Possibilities",
+  "tier2_statement": "3:TH3:3VOLUTION",
+  "tier2_note": "Colon-delimited like the master brand PUABO:TRIO:3VO. Not 'THE 3VOLUTION'.",
+  "typeface": "Helvetica, Arial, \"Helvetica Neue\", sans-serif",
+  "mono": "ui-monospace, SFMono-Regular, Menlo, monospace",
+  "palette": {
+    "void":   "#03030A",
+    "void_2": "#07070F",
+    "void_3": "#0C0C18",
+    "ink":    "#FFFFFF",
+    "ink_2":  "#C9CEDE",
+    "ink_3":  "#7C839B",
+    "ink_4":  "#4A5065",
+    "a1_cyan":   "#00F0FF",
+    "a2_violet": "#7A00FF",
+    "a3_mint":   "#38E1B0",
+    "a4_blue":   "#5AA9FF",
+    "heritage_gold":  "#C9A227",
+    "heritage_gold2": "#E8C65A",
+    "heritage_lapis": "#1E3A6E"
+  },
+  "palette_scope": {
+    "canonical": ["void","void_2","void_3","ink","ink_2","ink_3","ink_4","a1_cyan","a2_violet","a3_mint","a4_blue"],
+    "heritage_only": ["heritage_gold","heritage_gold2","heritage_lapis"],
+    "heritage_rule": "Gold and lapis are confined to the 'ancient wisdom' heritage layer. They are never used as interface chrome."
+  },
+  "geometry": {
+    "chevrons": 3,
+    "node_count": 20,
+    "apex": [128, 186],
+    "viewbox": "0 0 256 256",
+    "paths": [
+      {"d": "M66 100 L128 186 L190 100", "stroke": "gradient:cyan-violet", "width": 13.0},
+      {"d": "M82 122 L128 186 L174 122", "stroke": "#38E1B0", "width": 11.7},
+      {"d": "M98 145 L128 186 L158 145", "stroke": "#7A00FF", "width": 10.4}
+    ],
+    "apex_dot": {"cx": 128, "cy": 186, "r": 8, "fill": "#00F0FF"}
+  },
+  "five_worlds": [
+    {"id": "vcos",   "num": "01", "name": "PUABO:v-COS",    "accent": "a1_cyan",   "state": "lineage"},
+    {"id": "civ",    "num": "02", "name": "PUABO:CIV",      "accent": "a3_mint",   "state": "lineage"},
+    {"id": "myth",   "num": "03", "name": "PUABO:MYTH:OS",  "accent": "a2_violet", "state": "lineage"},
+    {"id": "trio",   "num": "04", "name": "PUABO:TRIO",     "accent": "a4_blue",   "state": "foundation"},
+    {"id": "social", "num": "05", "name": "TRIO:SOCIAL",    "accent": "heritage_gold2", "state": "lineage"}
+  ],
+  "control_planes": [
+    {"name": "Master Dashboard Plane",         "route": "/dashboard"},
+    {"name": "PUABO Five Stack Control Planes", "route": "/stacks"},
+    {"name": "Runtime & Infrastructure",       "route": "/monitoring"},
+    {"name": "Execution & Orchestration",      "route": "/conductor"},
+    {"name": "Creative & Application",         "route": "/hub"},
+    {"name": "Commercial & Intelligence",      "route": "/intelligence"},
+    {"name": "Sovereign Control Panels",       "route": "/scp"}
+  ],
+  "state_vocabulary": {
+    "live": "Measured 200 at probe time.",
+    "reg":  "Registered and redirects, or declared but not probed live.",
+    "gap":  "Registered but not reachable at probe time."
+  },
+  "provenance": {
+    "emblem": "site_public/brand/assets/03_emblem.svg",
+    "palette_source": "rebuild/PUABO_TRIO_3VO_BRAND_SYSTEM_20261124T212659Z/tenants/puabo-trio-3vo.json",
+    "guidelines": "rebuild/PUABO_TRIO_3VO_BRAND_SYSTEM_20261124T212659Z/BRAND_GUIDELINES.md",
+    "note": "Identity reused from the owner's existing brand system. Not regenerated."
+  }
+}

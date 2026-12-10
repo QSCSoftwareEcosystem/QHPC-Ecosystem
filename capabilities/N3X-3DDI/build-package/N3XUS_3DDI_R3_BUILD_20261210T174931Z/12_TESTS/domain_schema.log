@@ -1,0 +1,23 @@
+1. Tensor20D validation:
+  [OK] rank3 valid
+  [OK] element_count=24
+  [OK] byte_size fp32=96
+  [OK] rank21 rejected
+  [OK] dims/rank mismatch rejected
+  [OK] negative dim rejected
+2. 20D binding round-trips through the REAL engine:
+  [OK] engine product == domain element_count
+  [OK] last coord offset == (N-1)*bytes
+3. Asset validation:
+  [OK] valid asset accepted
+  [OK] empty asset_id rejected
+4. Master/Micro pin + isolation:
+  [OK] micro validates against master
+  [OK] stale micro rejected on master drift
+5. 80/20 integer split invariant (must reconstitute total):
+  [OK] 80/20 reconstitutes total across all cases
+  [OK] 10000 -> 8000/2000
+6. Quote default zero recurring license:
+  [OK] recurring license == 0
+
+SCHEMA: 15 passed, 0 failed

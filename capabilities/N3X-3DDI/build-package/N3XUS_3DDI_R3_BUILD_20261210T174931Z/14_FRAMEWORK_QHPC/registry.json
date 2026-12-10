@@ -1,0 +1,149 @@
+api_version: qhpc/v1
+kind: Registry
+metadata:
+  entry_count: 2
+  catalog_digest: sha256:f9c2787202eafd0257bce07cba9d0786475c09556b34f29da49471654ac557f8
+spec:
+  entries:
+  - descriptor_digest: sha256:31d6f2a2a5e5210ab432186d76375d99a80f7ff85467684e32e7660150fbdf2a
+    catalog_repository: puabo-trio-build
+    validation:
+      contract: valid
+      attribution: valid
+      authority: ecosystem
+      curated_by: &id001
+      - n3x
+      project_reviewed: false
+      runtime: verified
+      documentation: linked
+      status: contract-valid
+      evidence: &id002
+      - 03_20D_COD3R/20D_CONTRACT_TEST.txt
+      - 12_TESTS/TEST_MATRIX.json
+    capability:
+      api_version: qhpc/v1
+      kind: Capability
+      metadata:
+        id: n3x-3ddi-tensor-fabric
+        name: N3X:3DDI 20D Tensor Fabric Bind
+        version: 1.0.0
+        project: hybrid-workflows
+        owners:
+        - n3x
+        repository:
+          url: https://github.com/BobbyBlanco04/puabo_trio-build
+          revision: '0000000000000000000000000000000000000000'
+        integration:
+          authority: ecosystem
+          maintainers: *id001
+          project_reviewed: false
+          runtime_status: verified
+          validation_status: contract-valid
+          evidence: *id002
+        visibility: public
+        maturity: prototype
+      spec:
+        component:
+          name: N3X:3DDI
+          description: Architecture-aligned 3D/4D digital-twin build layer bound to the N3X:COD3R 20D
+            tensor fabric. Deterministic, no inference.
+          license: proprietary
+        operations:
+        - id: bind-20d
+          title: Bind a tensor to the 20D fabric and resolve offsets
+          inputs: {}
+          outputs:
+            frame:
+              artifact_type: n3x.spatial-frame@1
+              description: Committed 20D spatial frame
+          runtime:
+            type: python-wheel
+            reference: qhpc-runtime://wheels/n3x-3ddi-1.0.0
+            digest: sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+          invocation:
+            entrypoint:
+            - python3
+            - r3_bind_20d.py
+            arguments: []
+            working_directory: /
+          execution_targets:
+          - local-cpu
+        guidance:
+          use_when:
+          - Bind a canonical 3DDI asset to the N3X:COD3R 20D tensor fabric.
+          quick_start:
+          - Run r3_bind_20d.py to execute the 29-check 20D contract test.
+          - Run r3e_vertical_slice.py for the end-to-end deterministic slice.
+          limitations:
+          - Deterministic only; performs no inference.
+          - Real-world physical capture is not substituted.
+        documentation:
+          qappswiki: n3x-3ddi
+  - descriptor_digest: sha256:ef851867d76c16156a5b5b1888310258100c30e8675a9662ecc6754d6a6924f5
+    catalog_repository: puabo-trio-build
+    validation:
+      contract: valid
+      attribution: valid
+      authority: ecosystem
+      curated_by: &id003
+      - n3x
+      project_reviewed: false
+      runtime: verified
+      documentation: linked
+      status: contract-valid
+      evidence: &id004
+      - tests/test_brand.py
+    capability:
+      api_version: qhpc/v1
+      kind: Capability
+      metadata:
+        id: n3x-brand-identity
+        name: N3X Branding Engine
+        version: 1.0.0
+        project: hybrid-workflows
+        owners:
+        - n3x
+        repository:
+          url: https://github.com/BobbyBlanco04/puabo_trio-build
+          revision: '0000000000000000000000000000000000000000'
+        integration:
+          authority: ecosystem
+          maintainers: *id003
+          project_reviewed: false
+          runtime_status: verified
+          validation_status: contract-valid
+          evidence: *id004
+        visibility: public
+        maturity: prototype
+      spec:
+        component:
+          name: N3X Branding Engine
+          description: 'Canonical identity engine: 55-45-17 marker, palette, 3-chevron/20-node geometry.
+            Deterministic, no inference.'
+          license: proprietary
+        operations:
+        - id: identity
+          title: Emit canonical brand identity stamp
+          inputs: {}
+          outputs: {}
+          runtime:
+            type: python-wheel
+            reference: qhpc-runtime://wheels/n3x-brand-1.0.0
+            digest: sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+          invocation:
+            entrypoint:
+            - python3
+            - src/brand/brand_engine.py
+            arguments: []
+            working_directory: /
+          execution_targets:
+          - local-cpu
+        guidance:
+          use_when:
+          - Render or verify the N3X canonical brand identity.
+          quick_start:
+          - Run tests/test_brand.py for the 12 identity invariants.
+          limitations:
+          - Deterministic only; performs no inference.
+        documentation:
+          qappswiki: n3x-brand

@@ -1,0 +1,12 @@
+{
+  "byte_size": 16588800,
+  "dims": [
+    2,
+    1080,
+    1920
+  ],
+  "element_count": 4147200,
+  "frame_id": 1,
+  "rank": 3,
+  "sha256": "5593696593f234ebabc5fbbf8b19d72b8133cc286c7190ca8650cb64d8c76858"
+}

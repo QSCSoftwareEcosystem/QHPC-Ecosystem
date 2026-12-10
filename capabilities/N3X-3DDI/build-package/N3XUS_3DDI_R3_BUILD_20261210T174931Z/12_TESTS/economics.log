@@ -1,0 +1,16 @@
+================================================================
+R3-H ECONOMICS + 80/20 INTEGER-CENT
+================================================================
+80/20 edge cases checked: 75, failures: 0
+
+Resource cost model (ASSUMED rates, sensitivity shown):
+  rates: {'gpu_second_usd': 0.0004, 'storage_gb_month_usd': 0.02, 'egress_gb_usd': 0.09, 'render_minute_usd': 0.05}
+  solo_creator     base=$5.27 low=$2.63 high=$10.54 license=$0.00
+  podcaster        base=$2.33 low=$1.17 high=$4.66 license=$0.00
+  indie_filmmaker  base=$13.09 low=$6.54 high=$26.18 license=$0.00
+
+Example creator product: one-time $499.00, recurring license $0.00
+  Gross $1000.00 - fees $15.00 = distributable $985.00
+  Creator 80% = $788.00 | Platform 20% = $197.00 | sum=$985.00
+
+ECONOMICS RESULT: PASS
