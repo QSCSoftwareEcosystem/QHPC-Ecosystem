@@ -2,7 +2,7 @@ api_version: qhpc/v1
 kind: Registry
 metadata:
   entry_count: 19
-  catalog_digest: sha256:f9c2787202eafd0257bce07cba9d0786475c09556b34f29da49471654ac557f8
+  catalog_digest: sha256:e0b73e8c06a861f71f6091a30d1e858b6b5f09936123dbdfb005cebd130f84ab
 spec:
   entries:
   - descriptor_digest: sha256:6a2402c79c105bae284a637ac180d6d4f308a00fca3cb1b3a85c0ea8f2744c70
@@ -582,7 +582,7 @@ spec:
         documentation:
           qappswiki: packages/lightstim.md
           url: https://github.com/QuTone/LightStim/blob/b08d4c2f9cd69531a51b658e6f88089be69f16c0/README.md
-  - descriptor_digest: sha256:31d6f2a2a5e5210ab432186d76375d99a80f7ff85467684e32e7660150fbdf2a
+  - descriptor_digest: sha256:07f8ef0e5ecf0213a1d26a0d3671d117214b58ef38a4c6bae8db7eeffff27e45
     catalog_repository: puabo-trio-build
     validation:
       contract: valid
@@ -595,8 +595,8 @@ spec:
       documentation: linked
       status: contract-valid
       evidence: &id014
-      - 03_20D_COD3R/20D_CONTRACT_TEST.txt
-      - 12_TESTS/TEST_MATRIX.json
+      - capabilities/N3X-3DDI/build-package/N3XUS_3DDI_R3_BUILD_20261210T174931Z/03_20D_COD3R/20D_CONTRACT_TEST.txt
+      - capabilities/N3X-3DDI/build-package/N3XUS_3DDI_R3_BUILD_20261210T174931Z/12_TESTS/TEST_MATRIX.json
     capability:
       api_version: qhpc/v1
       kind: Capability
@@ -609,7 +609,7 @@ spec:
         - n3x
         repository:
           url: https://github.com/BobbyBlanco04/puabo_trio-build
-          revision: '0000000000000000000000000000000000000000'
+          revision: 29349ba5a0ef1f5d2c7365cd68373ffc1936d015
         integration:
           authority: ecosystem
           maintainers: *id013
@@ -634,13 +634,14 @@ spec:
               artifact_type: n3x.spatial-frame@1
               description: Committed 20D spatial frame
           runtime:
-            type: python-wheel
-            reference: qhpc-runtime://wheels/n3x-3ddi-1.0.0
-            digest: sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            type: native-bundle
+            reference: qhpc-runtime://native/n3x-3ddi-1.0.0.zip
+            digest: sha256:07088d93d5396e622b8983d15c071b0de2e58265b74922aa055fe4895d343e58
           invocation:
             entrypoint:
             - python3
-            - r3_bind_20d.py
+            - -m
+            - n3x_3ddi_tensor_fabric.contract
             arguments: []
             working_directory: /
           execution_targets:
@@ -649,14 +650,14 @@ spec:
           use_when:
           - Bind a canonical 3DDI asset to the N3X:COD3R 20D tensor fabric.
           quick_start:
-          - Run r3_bind_20d.py to execute the 29-check 20D contract test.
-          - Run r3e_vertical_slice.py for the end-to-end deterministic slice.
+          - Run `python3 -m n3x_3ddi_tensor_fabric.contract` to execute the 29-check 20D contract test.
+          - The bundle `qhpc-runtime://native/n3x-3ddi-1.0.0.zip` contains the package under `n3x_3ddi_tensor_fabric/`.
           limitations:
           - Deterministic only; performs no inference.
           - Real-world physical capture is not substituted.
         documentation:
           qappswiki: n3x-3ddi
-  - descriptor_digest: sha256:ef851867d76c16156a5b5b1888310258100c30e8675a9662ecc6754d6a6924f5
+  - descriptor_digest: sha256:967b782384f32da5fc0f72e9297b379257e18b4912fe232a951ae95de7088911
     catalog_repository: puabo-trio-build
     validation:
       contract: valid
@@ -669,7 +670,8 @@ spec:
       documentation: linked
       status: contract-valid
       evidence: &id016
-      - tests/test_brand.py
+      - capabilities/N3X-3DDI/branding/tests/test_brand.py
+      - capabilities/N3X-3DDI/branding/src/3vo_brand_kernel.json
     capability:
       api_version: qhpc/v1
       kind: Capability
@@ -682,7 +684,7 @@ spec:
         - n3x
         repository:
           url: https://github.com/BobbyBlanco04/puabo_trio-build
-          revision: '0000000000000000000000000000000000000000'
+          revision: 29349ba5a0ef1f5d2c7365cd68373ffc1936d015
         integration:
           authority: ecosystem
           maintainers: *id015
@@ -704,13 +706,13 @@ spec:
           inputs: {}
           outputs: {}
           runtime:
-            type: python-wheel
-            reference: qhpc-runtime://wheels/n3x-brand-1.0.0
-            digest: sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+            type: native-bundle
+            reference: qhpc-runtime://native/n3x-brand-1.0.0.zip
+            digest: sha256:7cd28e74f2bcca5c9e7bc95a0ef50000212078fa55b18d17d6f31478633eaf64
           invocation:
             entrypoint:
             - python3
-            - src/brand/brand_engine.py
+            - brand_engine.py
             arguments: []
             working_directory: /
           execution_targets:
@@ -719,7 +721,9 @@ spec:
           use_when:
           - Render or verify the N3X canonical brand identity.
           quick_start:
-          - Run tests/test_brand.py for the 12 identity invariants.
+          - Run `python3 tests/test_brand.py` for the 12 identity invariants.
+          - The bundle `qhpc-runtime://native/n3x-brand-1.0.0.zip` contains `brand_engine.py`, `n3x_brand.py`
+            and `3vo_brand_kernel.json`.
           limitations:
           - Deterministic only; performs no inference.
         documentation:

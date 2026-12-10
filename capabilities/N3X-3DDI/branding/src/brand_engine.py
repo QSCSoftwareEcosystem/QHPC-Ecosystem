@@ -84,6 +84,28 @@ class BrandEngine:
         results.append({"name": "not_claimed_present",
                         "ok": bool(ident.get("not_claimed")),
                         "detail": "present" if ident.get("not_claimed") else "MISSING"})
+        # brand name and version are the locked identity, not a guess
+        results.append({"name": "brand_name_is_3dg3",
+                        "ok": ident.get("brand") == "N3X:SOV:3DG3",
+                        "detail": str(ident.get("brand"))})
+        results.append({"name": "version_present",
+                        "ok": bool(ident.get("version")),
+                        "detail": str(ident.get("version"))})
+        # palette is non-empty and carries the void ground plus the cyan accent
+        pal = self.palette()
+        results.append({"name": "palette_non_empty",
+                        "ok": bool(pal),
+                        "detail": str(len(pal))})
+        results.append({"name": "palette_has_void_and_cyan",
+                        "ok": ("void" in pal and "a1_cyan" in pal),
+                        "detail": "void+a1_cyan" if ("void" in pal and "a1_cyan" in pal) else "MISSING"})
+        # dispatch is deterministic: same capability yields equal output twice
+        results.append({"name": "dispatch_identity_deterministic",
+                        "ok": self.dispatch("brand.identity") == self.dispatch("brand.identity"),
+                        "detail": "stable"})
+        results.append({"name": "kernel_sha_is_64_hex",
+                        "ok": len(self.kernel_sha256()) == 64,
+                        "detail": self.kernel_sha256()[:12]})
         return results
 
     def dispatch(self, capability: str, payload: dict | None = None) -> dict:
@@ -103,3 +125,17 @@ class BrandEngine:
 
 def build_engine() -> BrandEngine:
     return BrandEngine()
+
+
+if __name__ == "__main__":
+    import json
+    import sys
+
+    engine = build_engine()
+    result = engine.dispatch("brand.invariants")
+    print(engine.banner())
+    for item in result["output"]["invariants"]:
+        print(f"  [{'OK' if item['ok'] else 'FAIL'}] {item['name']} ({item['detail']})")
+    print(f"\ninference_performed: {result['inference_performed']}")
+    print(f"all_ok: {result['output']['all_ok']}")
+    sys.exit(0 if result["output"]["all_ok"] else 1)

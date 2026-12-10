@@ -11,7 +11,7 @@
     ],
     "repository": {
       "url": "https://github.com/BobbyBlanco04/puabo_trio-build",
-      "revision": "0000000000000000000000000000000000000000"
+      "revision": "29349ba5a0ef1f5d2c7365cd68373ffc1936d015"
     },
     "integration": {
       "authority": "ecosystem",
@@ -22,7 +22,8 @@
       "runtime_status": "verified",
       "validation_status": "contract-valid",
       "evidence": [
-        "tests/test_brand.py"
+        "capabilities/N3X-3DDI/branding/tests/test_brand.py",
+        "capabilities/N3X-3DDI/branding/src/3vo_brand_kernel.json"
       ]
     },
     "visibility": "public",
@@ -41,14 +42,14 @@
         "inputs": {},
         "outputs": {},
         "runtime": {
-          "type": "python-wheel",
-          "reference": "qhpc-runtime://wheels/n3x-brand-1.0.0",
-          "digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          "type": "native-bundle",
+          "reference": "qhpc-runtime://native/n3x-brand-1.0.0.zip",
+          "digest": "sha256:7cd28e74f2bcca5c9e7bc95a0ef50000212078fa55b18d17d6f31478633eaf64"
         },
         "invocation": {
           "entrypoint": [
             "python3",
-            "src/brand/brand_engine.py"
+            "brand_engine.py"
           ],
           "arguments": [],
           "working_directory": "/"
@@ -63,7 +64,8 @@
         "Render or verify the N3X canonical brand identity."
       ],
       "quick_start": [
-        "Run tests/test_brand.py for the 12 identity invariants."
+        "Run `python3 tests/test_brand.py` for the 12 identity invariants.",
+        "The bundle `qhpc-runtime://native/n3x-brand-1.0.0.zip` contains `brand_engine.py`, `n3x_brand.py` and `3vo_brand_kernel.json`."
       ],
       "limitations": [
         "Deterministic only; performs no inference."

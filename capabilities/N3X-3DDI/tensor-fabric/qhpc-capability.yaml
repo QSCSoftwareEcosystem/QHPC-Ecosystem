@@ -11,7 +11,7 @@
     ],
     "repository": {
       "url": "https://github.com/BobbyBlanco04/puabo_trio-build",
-      "revision": "0000000000000000000000000000000000000000"
+      "revision": "29349ba5a0ef1f5d2c7365cd68373ffc1936d015"
     },
     "integration": {
       "authority": "ecosystem",
@@ -22,8 +22,8 @@
       "runtime_status": "verified",
       "validation_status": "contract-valid",
       "evidence": [
-        "03_20D_COD3R/20D_CONTRACT_TEST.txt",
-        "12_TESTS/TEST_MATRIX.json"
+        "capabilities/N3X-3DDI/build-package/N3XUS_3DDI_R3_BUILD_20261210T174931Z/03_20D_COD3R/20D_CONTRACT_TEST.txt",
+        "capabilities/N3X-3DDI/build-package/N3XUS_3DDI_R3_BUILD_20261210T174931Z/12_TESTS/TEST_MATRIX.json"
       ]
     },
     "visibility": "public",
@@ -47,14 +47,15 @@
           }
         },
         "runtime": {
-          "type": "python-wheel",
-          "reference": "qhpc-runtime://wheels/n3x-3ddi-1.0.0",
-          "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          "type": "native-bundle",
+          "reference": "qhpc-runtime://native/n3x-3ddi-1.0.0.zip",
+          "digest": "sha256:07088d93d5396e622b8983d15c071b0de2e58265b74922aa055fe4895d343e58"
         },
         "invocation": {
           "entrypoint": [
             "python3",
-            "r3_bind_20d.py"
+            "-m",
+            "n3x_3ddi_tensor_fabric.contract"
           ],
           "arguments": [],
           "working_directory": "/"
@@ -69,8 +70,8 @@
         "Bind a canonical 3DDI asset to the N3X:COD3R 20D tensor fabric."
       ],
       "quick_start": [
-        "Run r3_bind_20d.py to execute the 29-check 20D contract test.",
-        "Run r3e_vertical_slice.py for the end-to-end deterministic slice."
+        "Run `python3 -m n3x_3ddi_tensor_fabric.contract` to execute the 29-check 20D contract test.",
+        "The bundle `qhpc-runtime://native/n3x-3ddi-1.0.0.zip` contains the package under `n3x_3ddi_tensor_fabric/`."
       ],
       "limitations": [
         "Deterministic only; performs no inference.",
