@@ -31,7 +31,8 @@ def test_published_capabilities_separate_tool_and_integration_identity() -> None
         (ROOT / "capabilities").rglob("qhpc-capability.yaml")
     )
 
-    assert len(descriptors) == 17
+    # 17 framework capabilities + 2 N3X:3DDI (PUABO:TRIO:3VO) capabilities
+    assert len(descriptors) == 19
     for descriptor in descriptors:
         capability = validate_contract("capability", descriptor)
         assert capability["spec"]["component"]["name"]

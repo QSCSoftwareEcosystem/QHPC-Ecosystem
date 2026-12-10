@@ -297,6 +297,7 @@ def test_draft_cross_project_artifact_types_are_valid() -> None:
         "qflow-taskset-result-v1.yaml",
         "qflow-taskset-v1.yaml",
         "stim-circuit-v1.yaml",
+        "n3x-spatial-frame-artifact-type.yaml",
     }
     for path in paths:
         validate_contract("artifact-type", path)

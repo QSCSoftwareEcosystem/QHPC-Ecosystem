@@ -2,7 +2,7 @@ api_version: qhpc/v1
 kind: Registry
 metadata:
   entry_count: 17
-  catalog_digest: sha256:be1d8377cb7766fe8ecb61bc20d86ac616881a479167828f230d5fb2363037cc
+  catalog_digest: sha256:e0b73e8c06a861f71f6091a30d1e858b6b5f09936123dbdfb005cebd130f84ab
 spec:
   entries:
   - descriptor_digest: sha256:6a2402c79c105bae284a637ac180d6d4f308a00fca3cb1b3a85c0ea8f2744c70

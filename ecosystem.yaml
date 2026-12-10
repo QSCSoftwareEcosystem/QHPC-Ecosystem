@@ -515,19 +515,29 @@ repositories:
   visibility: unknown
   canonical_status: unresolved
 - slug: puabo-trio-build
-  display_name: N3X:3DDI (PUABO:TRIO:3VO)
+  display_name: PUABO:TRIO:3VO (N3X:3DDI)
   source_url: https://github.com/BobbyBlanco04/puabo_trio-build
-  notes: N3X:3DDI 20D tensor-fabric build layer; deterministic, no inference.
+  notes: >-
+    PUABO:TRIO:3VO is the evolution of PUABO:TRIO Build, not a separate project.
+    Everything PUABO:TRIO Build carried forward into it: the 20D tensor fabric
+    (N3X:COD3R / 3DG3 sovereign engine, QM identity, Continuum, brand kernel,
+    3VO front door) is the R3 bring-forward lineage recorded in
+    capabilities/N3X-3DDI/R3_BRINGFORWARD_LINEAGE.json. Deterministic build
+    layer; no inference is performed. This entry supersedes the prior
+    PUABO:TRIO Build framing and is the canonical registration for that lineage.
   qsc_project: hybrid-workflows
-  package_role: other
+  package_role: framework
   capabilities:
   - qhpc
   - tensor-fabric
+  - branding
+  - code-generation
   hardware_targets:
   - local-cpu
   interfaces:
   - python-api
   - cli
+  - registry
   environment: python-lib
   container_status: ready
   visibility: public

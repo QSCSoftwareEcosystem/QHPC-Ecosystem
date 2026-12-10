@@ -27,6 +27,7 @@ def test_catalog_covers_mirror_manifest_and_non_mirrored_repositories() -> None:
         "NWQ-Sim",
         "NWQSim-QFlow",
         "openqse-spec",
+        "puabo-trio-build",
     }
     assert catalog.repository("HeteQSys").container_status == "blocked"
     assert catalog.repository("NWQ-Sim").source_url == (
