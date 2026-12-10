@@ -1,0 +1,11 @@
+{
+  "doctrine": "PRESERVE_FIRST_ADD_IN_ONLY_NON_DESTRUCTIVE_FAIL_CLOSED",
+  "handshake": "55-45-17",
+  "production_deploy": false,
+  "payment_rail": false,
+  "card7_dispatch": false,
+  "quantal": "READ_ONLY",
+  "r3x": "GATED",
+  "cod3r_20d_contract_sha256": "2a5f32b5cca69fa1268fba1dd5a5a49cf4e8ac4784956cc0d1d229a773d9d5b7",
+  "build_utc": "2026-12-10T17:49:55Z"
+}

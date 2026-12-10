@@ -1,0 +1,55 @@
+{
+  "cost_model": {
+    "indie_filmmaker": {
+      "assumed_usage": {
+        "egress_gb": 60,
+        "gpu_sec": 3600,
+        "render_min": 45,
+        "storage_gb": 200
+      },
+      "cost_usd_base": 13.09,
+      "cost_usd_high_200pct": 26.18,
+      "cost_usd_low_50pct": 6.54,
+      "recurring_software_license_usd": 0.0
+    },
+    "podcaster": {
+      "assumed_usage": {
+        "egress_gb": 8,
+        "gpu_sec": 900,
+        "render_min": 5,
+        "storage_gb": 50
+      },
+      "cost_usd_base": 2.33,
+      "cost_usd_high_200pct": 4.66,
+      "cost_usd_low_50pct": 1.17,
+      "recurring_software_license_usd": 0.0
+    },
+    "solo_creator": {
+      "assumed_usage": {
+        "egress_gb": 20,
+        "gpu_sec": 1800,
+        "render_min": 15,
+        "storage_gb": 100
+      },
+      "cost_usd_base": 5.27,
+      "cost_usd_high_200pct": 10.54,
+      "cost_usd_low_50pct": 2.63,
+      "recurring_software_license_usd": 0.0
+    }
+  },
+  "edge_cases_checked": 75,
+  "edge_failures": 0,
+  "example_split": {
+    "creator": 78800,
+    "deductions": 1500,
+    "distributable": 98500,
+    "gross": 100000,
+    "platform": 19700
+  },
+  "rates": {
+    "egress_gb_usd": 0.09,
+    "gpu_second_usd": 0.0004,
+    "render_minute_usd": 0.05,
+    "storage_gb_month_usd": 0.02
+  }
+}

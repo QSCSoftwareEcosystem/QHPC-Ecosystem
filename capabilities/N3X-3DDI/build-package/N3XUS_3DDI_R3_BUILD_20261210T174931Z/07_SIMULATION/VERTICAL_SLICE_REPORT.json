@@ -1,0 +1,109 @@
+{
+  "asset": {
+    "asset_id": "HW-CREATOR-004",
+    "category": "cinema_capture",
+    "created_utc": 1796924915.7007444,
+    "evidence_class": "MANUFACTURER_FACT",
+    "name": "Blackmagic URSA Cine 12K LF + EVF",
+    "source_ref": "HARDWARE_FUNCTIONAL_SEED_REGISTER.csv (R3)",
+    "source_sha256": "",
+    "specs": {
+      "mount": "LPL",
+      "proxy_tensor": "2x1080x1920",
+      "sensor_native": "12288x6480"
+    },
+    "substitution_class": "VIRTUAL_REPLACEABLE",
+    "tensor20d": {
+      "dims": [
+        2,
+        1080,
+        1920
+      ],
+      "elem_bytes": 4,
+      "rank": 3
+    },
+    "twin_maturity": "SIMULATED_MODEL",
+    "units": {
+      "bit_depth": "bits",
+      "frame_rate": "fps",
+      "resolution": "pixels"
+    }
+  },
+  "capability": {
+    "asset_id": "HW-CREATOR-004",
+    "capability_id": "cap-capture-synthetic",
+    "fidelity_note": "Synthetic renderer supplies frames; no lens/DOF/rolling shutter physics of a real 12K sensor.",
+    "function": "high_end_cinema_capture",
+    "residual_physical_need": "Real-world scene capture (live actors, locations, physical product) still requires a genuine sensor or remote/shared capture. NOT substituted.",
+    "substitution_class": "VIRTUAL_REPLACEABLE"
+  },
+  "constraints": [
+    {
+      "constraint_id": "C-res",
+      "detail": "proxy 1080x1920 vs deliverable 1080x1920",
+      "satisfied": true
+    },
+    {
+      "constraint_id": "C-storage",
+      "detail": "1min=29.9GB vs 50GB buffer",
+      "satisfied": true
+    },
+    {
+      "constraint_id": "C-bandwidth",
+      "detail": "needed=3.98Gbps vs 25Gbps",
+      "satisfied": true
+    }
+  ],
+  "deterministic": true,
+  "device": "HW-CREATOR-004",
+  "elapsed_seconds": 0.924,
+  "inference_performed": false,
+  "master": {
+    "asset_ids": [
+      "HW-CREATOR-004"
+    ],
+    "cod3r_20d_contract_sha256": "2a5f32b5cca69fa1268fba1dd5a5a49cf4e8ac4784956cc0d1d229a773d9d5b7",
+    "created_utc": 1796924916.621745,
+    "master_id": "N3X3DDI-MASTER-1",
+    "pin_hash": "5a6a6a9c2d05db876ee36aaa2de794d617724bd9101992afa3906c19efb0bc37",
+    "version": "1.0.0",
+    "workflow_ids": [
+      "WF-cinema-synthetic"
+    ]
+  },
+  "metrics": {
+    "frame_bytes": 8294400,
+    "minute_bytes": 29859840000,
+    "needed_gbps": 3.981312
+  },
+  "micro": {
+    "capture_mode": "SYNTHETIC_ONLY",
+    "created_utc": 1796924916.6218097,
+    "master_id": "N3X3DDI-MASTER-1",
+    "master_pin": "5a6a6a9c2d05db876ee36aaa2de794d617724bd9101992afa3906c19efb0bc37",
+    "micro_id": "MICRO-indie-filmmaker-001",
+    "permitted_capability_ids": [
+      "cap-capture-synthetic"
+    ],
+    "profile": "indie_filmmaker",
+    "quota_gpu_seconds": 3600,
+    "quota_storage_gb_month": 200,
+    "tenant_id": "tenant-indie-001"
+  },
+  "output": {
+    "elements": 4147200,
+    "frame_id": 1,
+    "nbytes": 16588800,
+    "notified": [
+      [
+        4096,
+        16588800,
+        1
+      ]
+    ],
+    "ptr": 4096,
+    "sha256": "5593696593f234ebabc5fbbf8b19d72b8133cc286c7190ca8650cb64d8c76858"
+  },
+  "slice": "R3-E",
+  "timestamp_utc": 1796924915.697951
+}

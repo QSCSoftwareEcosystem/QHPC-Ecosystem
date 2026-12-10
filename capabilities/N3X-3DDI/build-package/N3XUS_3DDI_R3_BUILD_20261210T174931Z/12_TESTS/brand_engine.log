@@ -1,0 +1,16 @@
+Branding engine:
+  banner: N3X:SOV:3DG3 v1.0.0  [55-45-17]
+  [OK] brand name N3X:SOV:3DG3
+  [OK] version present
+  [OK] marker == [55,45,17]
+  [OK] marker_sum == 117
+  [OK] palette non-empty
+  [OK] palette has void + cyan
+  [OK] geometry chevrons==3
+  [OK] geometry node_count==20 (20D signature)
+  [OK] all invariants ok
+  [OK] dispatch identity deterministic
+  [OK] dispatch invariants all_ok
+  [OK] kernel sha is 64 hex
+
+BRAND: 12 passed, 0 failed

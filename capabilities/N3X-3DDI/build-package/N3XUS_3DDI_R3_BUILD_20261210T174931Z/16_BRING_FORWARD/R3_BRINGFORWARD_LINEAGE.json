@@ -1,0 +1,105 @@
+{
+  "carried_into": "N3X:3DDI R3 framework build (qhpc/v1)",
+  "generated_utc": "2026-12-10T17:54:51.196992+00:00",
+  "surfaces": [
+    {
+      "bytes": 3718,
+      "exists": true,
+      "note": "N3X:COD3R canonical engine (bound in R3-B)",
+      "path": "n3x-quantum-fabric/wasm-edge-shell/n3x_tensor_fabric.wat",
+      "sha256": "2a5f32b5cca69fa1268fba1dd5a5a49cf4e8ac4784956cc0d1d229a773d9d5b7",
+      "surface": "20D tensor fabric"
+    },
+    {
+      "bytes": 548846,
+      "exists": true,
+      "note": "190-engine COD3R authority (verified hash)",
+      "path": "site_public/N3X_SOV_3DG3_v1.0.0.tar.gz",
+      "sha256": "9d0fc1ccc7a05334cee78f7c625d317b2ed71188628b9e38ccf37fd9554a2b18",
+      "surface": "3DG3 sovereign engine"
+    },
+    {
+      "bytes": 3019,
+      "exists": true,
+      "note": "ML-DSA-65 identity / quorum consensus",
+      "path": "qm_fabric/src/identity.py",
+      "sha256": "48d51f5f5bb5daef4597f309bbd3654e4b616889c551ff0e42ba619c2f57b9ae",
+      "surface": "QM fabric"
+    },
+    {
+      "bytes": 11801,
+      "exists": true,
+      "note": "shared-compute / 136 Tbps fabric model",
+      "path": "continuum/engine/fabric.py",
+      "sha256": "d38a73464a3152d73605b060936b0c0b6ebd9f3a32c7efd8a824b86a6fc0dc37",
+      "surface": "Continuum"
+    },
+    {
+      "bytes": 1815,
+      "exists": true,
+      "note": "canonical identity N3X:SOV:3DG3",
+      "path": "sovereign_edge/n3x_brand.py",
+      "sha256": "311e9b10f8dee3f9fa03e19a220d3ed2ca07d12a87b0551630281e95c2273771",
+      "surface": "Brand module"
+    },
+    {
+      "bytes": 3447,
+      "exists": true,
+      "note": "PUABO:TRIO:3VO palette/geometry (20 nodes)",
+      "path": "site_public/3vo_brand_kernel.json",
+      "sha256": "70c93f537e577581e051a229fbf1bf22844253ae8b2f8ab2c0169a52a89bc4ee",
+      "surface": "Brand kernel"
+    },
+    {
+      "bytes": 37529,
+      "exists": true,
+      "note": "creator entry surface",
+      "path": "site_public/3vo/index_3vo.html",
+      "sha256": "5edde606723d96168ea064f651f573324d7393f569f2cfb8004c838e457fd1a7",
+      "surface": "3VO front door"
+    },
+    {
+      "bytes": 14228,
+      "exists": true,
+      "note": "quantum runner install",
+      "path": "sovereign_edge/qhpc/install-qhpc-cudaq.sh",
+      "sha256": "73d4f39558baf76ccdd2a6641aa5980017b5cd16f91e634605f2dbba132d5ea7",
+      "surface": "QHPC runner"
+    },
+    {
+      "bytes": 22936,
+      "exists": true,
+      "note": "24/7 VM kit",
+      "path": "sovereign_edge/talos/N3X_TALOS_HYPERVISOR_V115.zip",
+      "sha256": "98c5376629d0a9fef6719994407bc4512669de20c691a27418f755dd873f0c72",
+      "surface": "Talos hypervisor"
+    },
+    {
+      "bytes": 8457,
+      "exists": true,
+      "note": "merkle seal of runtime+gate+fabric",
+      "path": "sovereign_edge/seal_sov3dg3.py",
+      "sha256": "58e9cf38ae4f21106c18e49e21585bda0d4d82370b6b4febfbc8f7260a8dae70",
+      "surface": "Sovereign edge seal"
+    },
+    {
+      "bytes": 12325,
+      "exists": true,
+      "note": "302 commits / 37 milestones / 92 ledger",
+      "path": "N3XUS_30DAY_JOURNEY_STATUS_REPORT.md",
+      "sha256": "bad060ad6f91e9e198bba32102abcb06f401248471f6307804ffd7f4a91b76f5",
+      "surface": "30-day report"
+    },
+    {
+      "bytes": 17471,
+      "exists": true,
+      "note": "master execute v3.0.0",
+      "path": "sovereign-fabric/n3xus_master_execute.sh",
+      "sha256": "c9d60c7db0f4f40f9b7d70e821a7d4384c8134011163236d4dabde4d3c68754b",
+      "surface": "Engine fabric"
+    }
+  ],
+  "surfaces_present": 12,
+  "surfaces_total": 12,
+  "workspace": "/workspace/project"
+}

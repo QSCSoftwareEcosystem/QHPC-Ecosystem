@@ -1,0 +1,22 @@
+================================================================
+R3-F MASTER ASSET REGISTRY (hardware functional expansion)
+================================================================
+Seed units modelled : 12
+Fully virtualisable : 10/12 (83%)
+By substitution class:
+  PHYSICAL_CAPTURE_REQUIRED  1
+  RENTAL_OR_PROCUREMENT      1
+  SHARED_COMPUTE             3
+  SOFTWARE_SUBSTITUTE        4
+  USER_OWNED_DEVICE          1
+  VIRTUAL_REPLACEABLE        2
+
+Topology constraint checks:
+  [OK] C-avail-HW-CREATOR-004: HW-CREATOR-004 substitution=VIRTUAL_REPLACEABLE
+  [OK] C-avail-HW-CREATOR-006: HW-CREATOR-006 substitution=VIRTUAL_REPLACEABLE
+  [OK] C-avail-HW-CREATOR-007: HW-CREATOR-007 substitution=SOFTWARE_SUBSTITUTE
+  [FAIL] C-crown-synthetic: Crown-Link requires physical; excluded from synthetic-only build
+
+Constraint solver correctly rejects physical-only unit in synthetic build: YES
+
+REGISTRY RESULT: PASS

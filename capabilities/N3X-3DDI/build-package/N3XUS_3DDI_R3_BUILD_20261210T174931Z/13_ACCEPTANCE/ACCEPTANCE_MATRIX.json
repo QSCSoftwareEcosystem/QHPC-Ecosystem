@@ -1,0 +1,71 @@
+{
+  "all_met": true,
+  "gates": [
+    {
+      "evidence": "29/29 contract checks; source sha 2a5f32b5",
+      "gate": "1. 20D identified by source+version and contract bound+tested",
+      "met": true
+    },
+    {
+      "evidence": "190 engines; n3x.code.write dispatch proven",
+      "gate": "2. COD3R engine identified by registry + callable contract",
+      "met": true
+    },
+    {
+      "evidence": "QM/Continuum/3DG3 verified; reused not rebuilt",
+      "gate": "3. Service adapters source-verified, no duplicate control plane",
+      "met": true
+    },
+    {
+      "evidence": "sha 5593696593f234 identical across runs",
+      "gate": "4. One deterministic checksum-addressed output",
+      "met": true
+    },
+    {
+      "evidence": "Crown-Link physical unit rejected from synthetic build",
+      "gate": "5. Constraint tests catch injected incompatibility",
+      "met": true
+    },
+    {
+      "evidence": "declared assumed rates + low/high sensitivity",
+      "gate": "6. Resource costs measured or declared estimates w/ assumptions",
+      "met": true
+    },
+    {
+      "evidence": "11/11 isolation checks",
+      "gate": "7. One Micro Build from pinned Master, isolated from tenants",
+      "met": true
+    },
+    {
+      "evidence": "export provenance + byte-identical restore",
+      "gate": "8. Micro Build export/restore preserves provenance",
+      "met": true
+    },
+    {
+      "evidence": "10/12 virtualisable; residual physical stated per unit",
+      "gate": "9. No-purchase analysis identifies substitutions + residual",
+      "met": true
+    },
+    {
+      "evidence": "75 edge cases; no payment rail",
+      "gate": "10. 80/20 integer cents, no unauthorized money movement",
+      "met": true
+    },
+    {
+      "evidence": "SBOM + threat model + secret scan CLEAN",
+      "gate": "11. Dependencies/licenses/rights/security reviewed",
+      "met": true
+    },
+    {
+      "evidence": "read-only; no reseal; original ledger untouched",
+      "gate": "12. Protected systems + sealed evidence unchanged",
+      "met": true
+    },
+    {
+      "evidence": "TEST_MATRIX.json captures all",
+      "gate": "13. Tests list commands, timestamps, exit codes, output hashes",
+      "met": true
+    }
+  ],
+  "test_suites_all_pass": true
+}

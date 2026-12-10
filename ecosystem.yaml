@@ -352,7 +352,9 @@ repositories:
 - slug: ExaChem
   display_name: ExaChem QFlow
   source_url: https://github.com/ExaChem/exachem
-  notes: The pinned public ExaChem revision supplies the QFlow chemistry and cycle implementation. The observed task-set export hook is an uncommitted qiris-qflow development patch and is not a published executable EQO-QSC operation.
+  notes: The pinned public ExaChem revision supplies the QFlow chemistry and cycle
+    implementation. The observed task-set export hook is an uncommitted qiris-qflow
+    development patch and is not a published executable EQO-QSC operation.
   qsc_project: hybrid-workflows
   package_role: workflow
   capabilities:
@@ -375,7 +377,9 @@ repositories:
 - slug: IRIS-QIRIS
   display_name: QIRIS Runtime (IRIS/QIR-EE)
   source_url: https://github.com/ORNL/iris
-  notes: Public IRIS/QIR-EE source admitted as the runtime substrate for the proposed QIRIS task-orchestration boundary; the ecosystem does not claim an existing high-level VQE service.
+  notes: Public IRIS/QIR-EE source admitted as the runtime substrate for the proposed
+    QIRIS task-orchestration boundary; the ecosystem does not claim an existing high-level
+    VQE service.
   qsc_project: hybrid-workflows
   package_role: backend
   capabilities:
@@ -400,7 +404,9 @@ repositories:
 - slug: NWQSim-QFlow
   display_name: NWQSim QFlow VQE Plugin
   source_url: https://github.com/pnnl/nwq-sim
-  notes: Main-branch NWQSim source for the proposed formed-Hamiltonian VQE plugin. This is separate from the admitted tn_sim branch and the plugin remains an uncommitted qiris-qflow development patch.
+  notes: Main-branch NWQSim source for the proposed formed-Hamiltonian VQE plugin.
+    This is separate from the admitted tn_sim branch and the plugin remains an uncommitted
+    qiris-qflow development patch.
   qsc_project: hybrid-workflows
   package_role: simulator
   capabilities:
@@ -508,3 +514,21 @@ repositories:
   container_status: blocked
   visibility: unknown
   canonical_status: unresolved
+- slug: puabo-trio-build
+  display_name: N3X:3DDI (PUABO:TRIO:3VO)
+  source_url: https://github.com/BobbyBlanco04/puabo_trio-build
+  notes: N3X:3DDI 20D tensor-fabric build layer; deterministic, no inference.
+  qsc_project: hybrid-workflows
+  package_role: other
+  capabilities:
+  - qhpc
+  - tensor-fabric
+  hardware_targets:
+  - local-cpu
+  interfaces:
+  - python-api
+  - cli
+  environment: python-lib
+  container_status: ready
+  visibility: public
+  canonical_status: canonical

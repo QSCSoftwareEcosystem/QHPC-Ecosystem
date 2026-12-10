@@ -1,0 +1,38 @@
+1. set_dim_20d bounds (20D max):
+  [OK] set dim 0: got=0 want=0
+  [OK] set dim 19: got=0 want=0
+  [OK] reject dim 20: got=-1 want=-1
+2. compute_strides_20d vs independent reference:
+  [OK] rank2 dims=[3, 4] product: got=12 want=12
+  [OK] rank2 strides: got=[4, 1] want=[4, 1]
+  [OK] rank3 dims=[2, 3, 5] product: got=30 want=30
+  [OK] rank3 strides: got=[15, 5, 1] want=[15, 5, 1]
+  [OK] rank4 dims=[2, 2, 2, 2] product: got=16 want=16
+  [OK] rank4 strides: got=[8, 4, 2, 1] want=[8, 4, 2, 1]
+  [OK] rank5 dims=[2, 3, 2, 4, 5] product: got=240 want=240
+  [OK] rank5 strides: got=[120, 40, 20, 5, 1] want=[120, 40, 20, 5, 1]
+  [OK] rank8 dims=[2, 2, 2, 2, 2, 2, 2, 3] product: got=384 want=384
+  [OK] rank8 strides: got=[192, 96, 48, 24, 12, 6, 3, 1] want=[192, 96, 48, 24, 12, 6, 3, 1]
+3. resolve_offset_20d linearization:
+  [OK] coord[0, 0, 0] elem=1: got=0 want=0
+  [OK] coord[1, 2, 3] elem=1: got=33 want=33
+  [OK] coord[2, 3, 4] elem=1: got=59 want=59
+  [OK] coord[1, 0, 0] elem=1: got=20 want=20
+  [OK] coord[1,2,3] elem=4 (fp32): got=132 want=132
+4. alloc_tensor_buffer alignment:
+  [OK] first alloc 64-aligned: got=0 want=0
+  [OK] second alloc 64-aligned: got=0 want=0
+  [OK] no overlap: got=True want=True
+  [OK] third alloc 64-aligned: got=0 want=0
+  [OK] arena advanced: got=True want=True
+5. commit_spatial_frame -> host callback:
+  [OK] host notified once: got=1 want=1
+  [OK] frame ptr: got=4096 want=4096
+  [OK] frame len: got=256 want=256
+  [OK] frame id: got=42 want=42
+6. compute_strides_20d fail-closed:
+  [OK] rank 0 -> 0: got=0 want=0
+  [OK] rank 21 -> 0: got=0 want=0
+
+20D CONTRACT: 29/29 checks passed
+RESULT: PASS

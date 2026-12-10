@@ -1,0 +1,76 @@
+{
+  "api_version": "qhpc/v1",
+  "kind": "Capability",
+  "metadata": {
+    "id": "n3x-brand-identity",
+    "name": "N3X Branding Engine",
+    "version": "1.0.0",
+    "project": "hybrid-workflows",
+    "owners": [
+      "n3x"
+    ],
+    "repository": {
+      "url": "https://github.com/BobbyBlanco04/puabo_trio-build",
+      "revision": "0000000000000000000000000000000000000000"
+    },
+    "integration": {
+      "authority": "ecosystem",
+      "maintainers": [
+        "n3x"
+      ],
+      "project_reviewed": false,
+      "runtime_status": "verified",
+      "validation_status": "contract-valid",
+      "evidence": [
+        "tests/test_brand.py"
+      ]
+    },
+    "visibility": "public",
+    "maturity": "prototype"
+  },
+  "spec": {
+    "component": {
+      "name": "N3X Branding Engine",
+      "description": "Canonical identity engine: 55-45-17 marker, palette, 3-chevron/20-node geometry. Deterministic, no inference.",
+      "license": "proprietary"
+    },
+    "operations": [
+      {
+        "id": "identity",
+        "title": "Emit canonical brand identity stamp",
+        "inputs": {},
+        "outputs": {},
+        "runtime": {
+          "type": "python-wheel",
+          "reference": "qhpc-runtime://wheels/n3x-brand-1.0.0",
+          "digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        },
+        "invocation": {
+          "entrypoint": [
+            "python3",
+            "src/brand/brand_engine.py"
+          ],
+          "arguments": [],
+          "working_directory": "/"
+        },
+        "execution_targets": [
+          "local-cpu"
+        ]
+      }
+    ],
+    "guidance": {
+      "use_when": [
+        "Render or verify the N3X canonical brand identity."
+      ],
+      "quick_start": [
+        "Run tests/test_brand.py for the 12 identity invariants."
+      ],
+      "limitations": [
+        "Deterministic only; performs no inference."
+      ]
+    },
+    "documentation": {
+      "qappswiki": "n3x-brand"
+    }
+  }
+}

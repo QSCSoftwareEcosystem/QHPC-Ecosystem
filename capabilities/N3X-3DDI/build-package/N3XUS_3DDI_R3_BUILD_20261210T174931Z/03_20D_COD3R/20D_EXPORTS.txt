@@ -1,0 +1,8 @@
+EXPORTS:
+  alloc_tensor_buffer = Func
+  commit_spatial_frame = Func
+  compute_strides_20d = Func
+  n3x_linear_memory = Memory
+  reset_arena = Func
+  resolve_offset_20d = Func
+  set_dim_20d = Func

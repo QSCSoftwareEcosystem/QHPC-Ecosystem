@@ -1,0 +1,19 @@
+================================================================
+R3-E VERTICAL SLICE — HW-CREATOR-004 (URSA Cine 12K LF)
+================================================================
+Asset 20D binding : rank 3 dims [2, 1080, 1920]
+                  : 4147200 elements, 16588800 bytes
+Substitution      : VIRTUAL_REPLACEABLE
+Residual physical : Real-world scene capture (live actors, locations, physical p...
+Constraints:
+  [OK] C-res: proxy 1080x1920 vs deliverable 1080x1920
+  [OK] C-storage: 1min=29.9GB vs 50GB buffer
+  [OK] C-bandwidth: needed=3.98Gbps vs 25Gbps
+Virtual output    : 16588800 bytes @ 4096, frame 1
+Output SHA-256    : 5593696593f234ebabc5fbbf8b19d72b8133cc286c7190ca8650cb64d8c76858
+Host notify       : [(4096, 16588800, 1)]
+Master pin        : 5a6a6a9c2d05db87...
+Micro build       : MICRO-indie-filmmaker-001 (tenant tenant-indie-001)
+Elapsed           : 0.9305s
+
+SLICE RESULT: PASS

@@ -1,0 +1,20 @@
+{
+  "artifact_type_sha256": "efb264c9f79dc1c395fa75f4c3055e146e28b4dd44592d30d93bacfe189545cc",
+  "artifact_type_validate": {
+    "exit": 0,
+    "output": "Contract valid: artifact-type (/workspace/project/n3x_3ddi/framework/n3x-spatial-frame-artifact-type.yaml)"
+  },
+  "brand_capability_sha256": "0e7de8e45498cd11f5bc3a147dde87cffe76b6b40c6bb0af92ba9793d03a53c4",
+  "capability_20d_validate": {
+    "exit": 0,
+    "output": "Contract valid: capability (/workspace/project/n3x_3ddi/framework/n3x-3ddi-capability.yaml)"
+  },
+  "capability_brand_validate": {
+    "exit": 0,
+    "output": "Contract valid: capability (/workspace/project/n3x_3ddi/framework/n3x-brand-capability.yaml)"
+  },
+  "capability_sha256": "0741583d11194415e857be11896a092455f4b23427dc84eecc2e7954e6990759",
+  "framework_repo": "QSCSoftwareEcosystem/QHPC-Ecosystem",
+  "passed": true,
+  "validator": "qhpc_ecosystem.cli contract validate"
+}

@@ -1,0 +1,49 @@
+{
+  "assets": [
+    "HW-CREATOR-001",
+    "HW-CREATOR-002",
+    "HW-CREATOR-003",
+    "HW-CREATOR-004",
+    "HW-CREATOR-005",
+    "HW-CREATOR-006",
+    "HW-CREATOR-007",
+    "HW-CREATOR-008",
+    "HW-CREATOR-009",
+    "HW-CREATOR-010",
+    "HW-AI-001",
+    "HW-AI-002"
+  ],
+  "by_class": {
+    "PHYSICAL_CAPTURE_REQUIRED": 1,
+    "RENTAL_OR_PROCUREMENT": 1,
+    "SHARED_COMPUTE": 3,
+    "SOFTWARE_SUBSTITUTE": 4,
+    "USER_OWNED_DEVICE": 1,
+    "VIRTUAL_REPLACEABLE": 2
+  },
+  "constraints": [
+    {
+      "detail": "HW-CREATOR-004 substitution=VIRTUAL_REPLACEABLE",
+      "id": "C-avail-HW-CREATOR-004",
+      "satisfied": true
+    },
+    {
+      "detail": "HW-CREATOR-006 substitution=VIRTUAL_REPLACEABLE",
+      "id": "C-avail-HW-CREATOR-006",
+      "satisfied": true
+    },
+    {
+      "detail": "HW-CREATOR-007 substitution=SOFTWARE_SUBSTITUTE",
+      "id": "C-avail-HW-CREATOR-007",
+      "satisfied": true
+    },
+    {
+      "detail": "Crown-Link requires physical; excluded from synthetic-only build",
+      "id": "C-crown-synthetic",
+      "satisfied": false
+    }
+  ],
+  "solver_rejects_physical_in_synthetic": true,
+  "total": 12,
+  "virtualisable": 10
+}

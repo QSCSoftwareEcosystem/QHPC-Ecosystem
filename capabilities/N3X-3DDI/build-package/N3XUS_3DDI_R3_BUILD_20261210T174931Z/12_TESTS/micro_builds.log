@@ -1,0 +1,27 @@
+Master pin: 4a79d588393b9737...  manifest sha: 26bcc35e6bd77dc9...
+
+1. Provision three micro builds from one pinned master:
+  [OK] solo_creator provisioned 
+  [OK] podcaster provisioned 
+  [OK] indie_filmmaker provisioned 
+
+2. Tenant isolation (A cannot read B):
+  [OK] A reading A allowed 
+  [OK] A reading B blocked 
+  [OK] tenant dirs are distinct 
+
+3. Creator edit does not mutate master:
+  [OK] master manifest unchanged 
+
+4. Export with provenance:
+  [OK] export contains provenance 
+  [OK] provenance master_pin preserved 
+
+5. Restore rebuilds identical state:
+  [OK] restored state matches export 
+
+6. Rollback/validate refused on master pin drift:
+  [OK] stale micro rejected on drift 
+
+MICRO BUILDS: 11/11 checks passed
+RESULT: PASS
